@@ -2,9 +2,11 @@
 
 # Jothieshvaran Thangavel
 
-**I like understanding how things work. I like building what doesn't exist yet.**
+**Computer Science Engineering Student | AI & ML**
 
-Computer Science Engineering student specializing in AI & ML.
+<br/>
+
+***I like understanding how things work. I like building what doesn't exist yet.***
 
 Exploring the intersection of intelligent systems, software engineering, and unconventional problem-solving.
 
@@ -12,37 +14,35 @@ Exploring the intersection of intelligent systems, software engineering, and unc
 
 ---
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### WHAT I WORK WITH
 
-**WHAT I WORK WITH**
+<p>
+  <strong>Languages</strong><br/>
+  <code>Python</code> <code>Java</code> <code>C</code>
+</p>
 
-`Python` `Java` `C`
+<p>
+  <strong>AI & Machine Learning</strong><br/>
+  <code>PyTorch</code> <code>TensorFlow</code>
+</p>
 
-`PyTorch` `TensorFlow`
-
-`FastAPI` `React`
-
-</td>
-<td width="50%" valign="top">
-
-**WHAT INTERESTS ME**
-
-Artificial Intelligence
-
-Systems Engineering
-
-Applied Research
-
-Building Things
-
-</td>
-</tr>
-</table>
+<p>
+  <strong>Development</strong><br/>
+  <code>FastAPI</code> <code>React</code>
+</p>
 
 ---
 
-<p align="center">
-  <sub>Curiosity drives the questions. Engineering turns them into answers.</sub>
-</p>
+### WHAT INTERESTS ME
+
+Artificial Intelligence &nbsp; · &nbsp; Systems Engineering
+
+Applied Research &nbsp; · &nbsp; Building Things
+
+---
+
+<div align="center">
+
+***Curiosity drives the questions. Engineering turns them into answers.***
+
+</div>
