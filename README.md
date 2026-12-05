@@ -44,7 +44,7 @@ Exploring intelligent systems, software engineering, and unconventional problem-
 
 ---
 
-<div align="center">
+<div align="left">
 
 ***Curiosity drives the questions. Engineering turns them into answers.***
 
