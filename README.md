@@ -7,8 +7,6 @@
 
 *I like understanding how things work.*
 
-Exploring intelligent systems, software engineering, and unconventional problem-solving.
-
 </div>
 
 ---
@@ -40,18 +38,14 @@ Exploring intelligent systems, software engineering, and unconventional problem-
 
 ## Research & Publications
 
-### SMART STOCKS
-*Multimodal Stock Market Forecasting System*
+**SMART STOCKS** — *Multimodal Stock Market Forecasting System*
 
-An IEEE research paper exploring stock market forecasting through three complementary approaches:
-
-- Time-series analysis for market trends and patterns.
-- FinBERT-based financial sentiment analysis.
-- Graph Neural Networks for modeling relationships between stocks.
-
-**Conference:** ICoECIT 2026  
-**Paper ID:** 1299
+IEEE Research Paper · ICoECIT 2026 · Paper ID: 1299
 
 ---
 
+<div align="center">
+
 ***Curiosity drives the questions. Engineering turns them into answers.***
+
+</div>
