@@ -42,8 +42,6 @@ Exploring intelligent systems, software engineering, and unconventional problem-
 
 2026 IEEE International Conference on Emerging Computing and Intelligent Technologies (ICoECIT)
 
-**Paper ID:** 1299
-
 ---
 
 <div align="center">
