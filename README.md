@@ -2,7 +2,7 @@
 
 **Computer Science Engineering · Artificial Intelligence & Machine Learning**
 
-***I like understanding how things work. I like building what doesn't exist yet.***
+***I like understanding how things work.***
 
 Exploring the intersection of intelligent systems, software engineering, and unconventional problem-solving.
 
