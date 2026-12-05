@@ -5,7 +5,7 @@
 
 **Computer Science Engineering · Artificial Intelligence & Machine Learning**
 
-*I like understanding how things work.*
+Exploring intelligent systems, software engineering, and unconventional problem-solving.
 
 </div>
 
@@ -38,9 +38,11 @@
 
 ## Research & Publications
 
-**SMART STOCKS** — *Multimodal Stock Market Forecasting System*
+**SMART STOCKS: A Multimodal Deep Learning Framework for Stock Forecasting Using LSTM, FinBERT, and Graph Neural Networks**
 
-IEEE Research Paper · ICoECIT 2026 · Paper ID: 1299
+2026 IEEE International Conference on Emerging Computing and Intelligent Technologies (ICoECIT)
+
+**Paper ID:** 1299
 
 ---
 
