@@ -1,33 +1,92 @@
 
-<div align="left">
+<div align="center">
 
 # Jothieshvaran Thangavel
-
-**Computer Science Engineering · Artificial Intelligence & Machine Learning**
-
-Exploring intelligent systems, software engineering, and unconventional problem-solving.
+**Computer Science Engineering | Artificial Intelligence & Machine Learning**
 
 </div>
 
+<table>
+<tr>
+<td width="42%" valign="middle">
+
+<pre>
+   :        :   :#:
+  @@@:     #@@# :#
+ @@@@@#:  @@@@@@
+ @@@@#@@@@@@@@@@@
+#@@@##@@@@@@@@@@@#
+#@@@@@#@@@@@@@@@@@
+#@@@@@@@@@@@@@@@@@
+ @@@@@@@#@@#@@@@@#
+  @@@@@@@@@@@@@@@@#
+   @@@@@@@@@@@@@@@@:
+   @@@@@@@@@@@@@@@@@
+  :@@@@@@@@@@@@@@@@@
+  :@@@@@@@@@@@@@@@@@:
+  :@@@@@@@@@@@@@@@@@:
+   @@@@@@@@@@@@@@@@@@@@@@@@@#
+      :####@@####:::::::::::
+</pre>
+
+</td>
+<td valign="middle">
+
+<strong>PROFILE</strong><br/>
+Jothieshvaran Thangavel<br/><br/>
+
+<strong>DISCIPLINE</strong><br/>
+Computer Science Engineering<br/>
+AI & Machine Learning<br/><br/>
+
+<strong>FOCUS</strong><br/>
+Applied AI<br/>
+Systems Engineering<br/>
+Intelligent Data Analysis<br/><br/>
+
+<strong>INTERESTS</strong><br/>
+Deep Learning<br/>
+Research & Experimentation<br/>
+Software Architecture<br/><br/>
+
+<strong>STATUS</strong><br/>
+Always learning. Always experimenting.
+
+</td>
+</tr>
+</table>
+
 ---
 
-## Engineering Stack
+## ENGINEERING STACK
 
-**Programming:** `Python` · `Java` · `C` · `JavaScript`
+**Languages**
 
-**Machine Learning:** `PyTorch` · `TensorFlow` · `Scikit-learn` · `Hugging Face`
+`Python` `Java` `C` `JavaScript`
 
-**Intelligent Systems:** `FinBERT` · `LSTM` · `XGBoost` · `Graph Neural Networks` · `SHAP`
+**AI / ML**
 
-**Data & Computation:** `Pandas` · `NumPy` · `PyTorch Geometric` · `Time-Series Analysis`
+`PyTorch` `TensorFlow` `Scikit-learn` `Hugging Face` `FinBERT`
 
-**Application Engineering:** `FastAPI` · `React` · `REST APIs` · `SQL`
+**Deep Learning & Modeling**
 
-**Developer Environment:** `Git` · `GitHub` · `Linux` · `Bash` · `VS Code`
+`LSTM` `XGBoost` `Graph Neural Networks` `PyTorch Geometric` `SHAP`
+
+**Data & Computation**
+
+`Pandas` `NumPy` `Time-Series Analysis`
+
+**Application Engineering**
+
+`FastAPI` `React` `REST APIs` `SQL`
+
+**Environment**
+
+`Git` `GitHub` `Linux` `Bash` `VS Code`
 
 ---
 
-## Technical Focus
+## TECHNICAL FOCUS
 
 - **Applied AI** — Multimodal learning, NLP, predictive modeling and neural architectures.
 - **Systems Engineering** — Reliability, security, application architecture and software integrity.
@@ -36,15 +95,17 @@ Exploring intelligent systems, software engineering, and unconventional problem-
 
 ---
 
-## Research & Publications
+## RESEARCH & PUBLICATIONS
 
 **SMART STOCKS: A Multimodal Deep Learning Framework for Stock Forecasting Using LSTM, FinBERT, and Graph Neural Networks**
 
 2026 IEEE International Conference on Emerging Computing and Intelligent Technologies (ICoECIT)
 
+`Paper ID: 1299`
+
 ---
 
-<div align="left">
+<div align="center">
 
 ***Curiosity drives the questions. Engineering turns them into answers.***
 
