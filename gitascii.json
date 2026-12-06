@@ -1,4 +1,5 @@
 {
+  "username": "Jothieshvaran14",
   "widgets": [
     {
       "widgetId": "header",
@@ -45595,11 +45596,17 @@
     "textColor": "#e5e5e5",
     "accentColor": "#f0f0f0",
     "borderColor": "#252525",
-    "fontFamily": "'JetBrains Mono', monospace",
+    "fontFamily": "JetBrains Mono",
     "borderRadius": 0,
-    "padding": 64,
-    "themeMode": "dark",
-    "templateStyle": "native"
+    "padding": 0,
+    "themeMode": "light",
+    "templateStyle": "native",
+    "transparentBackground": false
   },
-  "templateId": "terminal"
+  "templateId": "terminal",
+  "profileSlug": "default",
+  "metadata": {
+    "revision": "rev_1796575583267_geugv",
+    "updatedAt": "2026-12-06T16:46:25.861Z"
+  }
 }
